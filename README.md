@@ -74,11 +74,3 @@ Hey, I'm **Yohann** — an IT student exploring app development and building sof
   <br />
   <img src="https://streak-stats.demolab.com?user=yorsonly&theme=tokyonight&hide_border=true&background=0B1020&ring=8B5CF6&fire=67E8F9&currStreakLabel=A5B4FC" alt="GitHub contribution streak" />
 </div>
-
----
-
-<div align="center">
-  <sub>✦ Stay curious. Keep building. Remember to look up. ✦</sub>
-  <br />
-  <sub>Made with ☕ and a little cosmic dust.</sub>
-</div>
