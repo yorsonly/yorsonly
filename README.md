@@ -79,8 +79,6 @@ Open **What it does** on a card to see the details.
   </tr>
 </table>
 
-<img src="assets/divider.gif" alt="" width="100%" height="16" />
-
 ## Stack
 
 <details open>
@@ -100,8 +98,6 @@ Open **What it does** on a card to see the details.
   <img src="https://img.shields.io/badge/Render-0F1A28?style=flat-square&logo=render&logoColor=FFB000" alt="Render" />
   <img src="https://img.shields.io/badge/Git-0F1A28?style=flat-square&logo=git&logoColor=FFB000" alt="Git" />
 </details>
-
-<img src="assets/divider.gif" alt="" width="100%" height="16" />
 
 ## How I test
 
